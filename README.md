@@ -2,7 +2,7 @@
 
 An interactive portfolio website built with **Streamlit**, **HTML/CSS** and **JavaScript**. It features glassmorphic design, mouse effects and a data-science themed animated background.
 
-🔗 **Live site:** https://YOUR-APP-NAME.streamlit.app
+🔗 **Live site:** https://dhruvportfolio.streamlit.app
 
 ## Sections
 - About me
